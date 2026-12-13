@@ -5,146 +5,148 @@
 */
 :root {
 
-  /* 
+	/* 
           < color-scheme >
 
   - 브라우저가 기본 UI 색상을 선택할 때 참고하는 값으로써, 주로 라이트 또는 다크 색상 환경을
     지원한다고 알려주는 CSS 속성.
     브라우저가 그에 맞춰 기본 폼 컨트롤이나 스크롤바 같은 UI 를 표시하는 데 참고하지만, 실제
     페이지 배경이나 글자색을 직접 바꾸는 속성은 아님에 주의.
-  */
-  color-scheme: light;
-  /* 페이지 전체 배경색 */
-  --color-background: #f5f7fb;
-  /* 카드와 버튼의 배경색 */
-  --color-surface: #ffffff;
-  /* 기본 글자색 */
-  --color-text: #202338;
-  /* 설명문 등 덜 강조하는 글자색 */
-  --color-muted: #646b80;
-  /* 주요 강조색과 예시 버튼 배경색 */
-  --color-primary: #635bff;
-  /* 강조 영역의 연한 배경색 */
-  --color-primary-soft: #eeedff;
-  /* 카드와 버튼 테두리색 */
-  --color-border: #e4e7f0;
-  /* 작은 요소 사이 간격 */
-  --space-small: 0.5rem;
-  /* 기본 간격 */
-  --space-medium: 1rem;
-  /* 넓은 간격 */
-  --space-large: 1.5rem;
-  /* 학습 카드 사이 간격 */
-  --space-section: 1.25rem;
-  /* 카드 모서리 둥글기 */
-  --radius-card: 1rem;
+    */
+	color-scheme: light;
+	/* 페이지 전체 배경색 */
+	--color-background: #f5f7fb;
+	/* 카드와 버튼의 배경색 */
+	--color-surface: #ffffff;
+	/* 기본 글자색 */
+	--color-text: #202338;
+	/* 설명문 등 덜 강조하는 글자색 */
+	--color-muted: #646b80;
+	/* 주요 강조색과 예시 버튼 배경색 */
+	--color-primary: #635bff;
+	/* 강조 영역의 연한 배경색 */
+	--color-primary-soft: #eeedff;
+	/* 카드와 버튼 테두리색 */
+	--color-border: #e4e7f0;
+	/* 작은 요소 사이 간격 */
+	--space-small: 0.5rem;
+	/* 기본 간격 */
+	--space-medium: 1rem;
+	/* 넓은 간격 */
+	--space-large: 1.5rem;
+	/* 학습 카드 사이 간격 */
+	--space-section: 1.25rem;
+	/* 카드 모서리 둥글기 */
+	--radius-card: 1rem;
 
-  /*
-          < box-shadow >
-  
-          inset | offset-x | offset-y | blur-radius | spread-radius | color
-  
-      - inset : 그림자를 요소 안쪽에 표시하도록하는 inset 자체가 키워드 값 - 생략하면 기본적으로 바깥쪽 그림자로 설정. (선택)
-      - offset-x | offset-y : 필수.
-      - blur-radius : 블러 - 그림자 가장자리를 흐리게 하는 값. (선택)
-                      설정할 경우 offset-y 바로 뒤에 와야 함.
-      - spread-radius : 그림자를 바깥쪽 또는 안쪽으로 확장하는 값. (선택)
-                        blur-radius 뒤에 설정.
-                        blur-radius 가 가장자리를 흐리게 하는 정도라면, spread-radius 는 흐리기 전 그림자 모양
-                        자체의 크기를 변경.
-      - color : 그림자 색상. (선택)
-  */
-  --shadow-card: 0 12px 32px rgb(33 40 77 / 7%);
-  /* 카드 그림자 */
+	/*
+            < box-shadow >
+    
+            inset | offset-x | offset-y | blur-radius | spread-radius | color
+    
+        - inset : 그림자를 요소 안쪽에 표시하도록하는 inset 자체가 키워드 값 - 생략하면 기본적으로 바깥쪽 그림자로 설정. (선택)
+        - offset-x | offset-y : 필수.
+        - blur-radius : 블러 - 그림자 가장자리를 흐리게 하는 값. (선택)
+                        설정할 경우 offset-y 바로 뒤에 와야 함.
+        - spread-radius : 그림자를 바깥쪽 또는 안쪽으로 확장하는 값. (선택)
+                          blur-radius 뒤에 설정.
+                          blur-radius 가 가장자리를 흐리게 하는 정도라면, spread-radius 는 흐리기 전 그림자 모양
+                          자체의 크기를 변경.
+       - color : 그림자 색상. (선택)
+    */
+	--shadow-card: 0 12px 32px rgb(33 40 77 / 7%);
+	/* 카드 그림자 */
 }
 
 /*
-  html 요소에 data-theme="dark" 가 설정되면 이 선택자가 일치.
-  같은 이름의 속성을 다시 선언해 기본값을 테마 값으로 덮어씀.
-  실제 컴포넌트 규칙은 그대로 두고 색상 변수만 교체하는 방식.
+    html 요소에 data-theme="dark" 가 설정되면 이 선택자가 일치.
+    같은 이름의 속성을 다시 선언해 기본값을 테마 값으로 덮어씀.
+    실제 컴포넌트 규칙은 그대로 두고 색상 변수만 교체하는 방식.
 */
 :root[data-theme="dark"] {
-  color-scheme: dark;
-  --color-background: #171a2b;
-  --color-surface: #22263a;
-  --color-text: #f1f2ff;
-  --color-muted: #b0b5ca;
-  --color-primary: #aaa4ff;
-  --color-primary-soft: #34304f;
-  --color-border: #3a4058;
-  --shadow-card: 0 12px 32px rgb(0 0 0 / 18%);
+	color-scheme: dark;
+	--color-background: #171a2b;
+	--color-surface: #22263a;
+	--color-text: #f1f2ff;
+	--color-muted: #b0b5ca;
+	--color-primary: #aaa4ff;
+	--color-primary-soft: #34304f;
+	--color-border: #3a4058;
+	--shadow-card: 0 12px 32px rgb(0 0 0 / 18%);
 
-  /*
-    중첩 규칙 : & 는 현재 부모 선택자(: root[data-theme="dark"])를 뜻하므로 결과는 : root[data-theme="dark"] .demo-button
-                자손 선택자는 & 생략 가능.
-                & 가 현재 부모 선택자를 의미하므로, & 뒤에 자손 선택자가 오는 경우에는, 당연히 & 뒤에 공백이 들어가야 함.
-  */
-  & .demo-button {
-    color: #171a2b;
-  }
+	/*
+        중첩 규칙 : & 는 현재 부모 선택자(: root[data-theme="dark"])를 뜻하므로 결과는 : root[data-theme="dark"] .demo-button
+                    자손과 자식 선택자는 & 생략 가능.
+                    & 가 현재 부모 선택자를 의미하므로, & 뒤에 자손 선택자가 오는 경우에는, 당연히 & 뒤에 공백이 들어가야 함.
+    */
+	& .demo-button {
+		color: #171a2b;
+	}
 }
 
 /* 모든 요소의 width/height 계산에 테두리와 안쪽 여백을 포함. */
 * {
-  box-sizing: border-box;
+	box-sizing: border-box;
 }
 
 /* 
   var(--변수명)으로 저장한 값을 사용. 변숫값이 달라지면 이 규칙을 사용하는 곳 모두 갱신. */
 body {
-  margin: 0;
-  min-height: 100vh;
-  background: var(--color-background);
-  color: var(--color-text);
-  font-family: "Segoe UI", "Noto Sans KR", sans-serif;
-  line-height: 1.7;
-  transition: background-color 180ms ease, color 180ms ease;
+	margin: 0;
+	min-height: 100vh;
+	background: var(--color-background);
+	color: var(--color-text);
+	font-family: "Segoe UI", "Noto Sans KR", sans-serif;
+
+	/* line-height 에 단위를 지정하지 않으면, 자신의 font-size 를 기준으로 배율이 적용 */
+	line-height: 1.7;
+	transition: background-color 180ms ease, color 180ms ease;
 }
 
 /* 
-  - 브라우저에 따라 버튼과 같은 폼 컨트롤에 기본 글꼴이 적용될 수 있음에 주의.
-  
-  - font 속성은 기본적으로 상속되므로, 상기 body 에 지정한 font-family 속성이 적용되어야 함에도
-    일부 브라우저에서는 버튼에 기본 글꼴이 적용되는 경우가 있어, 아래와같이 버튼에 font: inherit; 를
-    지정해 상속되도록 함.
+    - 브라우저에 따라 버튼과 같은 폼 컨트롤에 기본 글꼴이 적용될 수 있음에 주의.
+
+    - font 속성은 기본적으로 상속되므로, 상기 body 에 지정한 font-family 속성이 적용되어야 함에도
+      일부 브라우저에서는 버튼에 기본 글꼴이 적용되는 경우가 있어, 아래와같이 버튼에 font: inherit; 를
+      지정해 상속되도록 함.
     ( 실제 적용된 요소의 스타일은 Styles 탭이 아닌, Computed 탭에서 선택한 요소의 font-family 를 확인하는 것이 정확 )
 */
 button {
-  font: inherit;
+	font: inherit;
 }
 
 code,
 pre {
-  font-family: Consolas, "Courier New", monospace;
+	font-family: Consolas, "Courier New", monospace;
 }
 
 /* 긴 코드가 좁은 화면에서 잘리지 않도록 필요한 경우 가로 스크롤 적용. */
 pre {
-  overflow-x: auto;
-  margin: var(--space-large) 0 0;
-  padding: var(--space-medium);
-  border-radius: 0.7rem;
-  background: var(--color-background);
-  color: var(--color-text);
-  font-size: 0.9rem;
-  line-height: 1.6;
+	overflow-x: auto;
+	margin: var(--space-large) 0 0;
+	padding: var(--space-medium);
+	border-radius: 0.7rem;
+	background: var(--color-background);
+	color: var(--color-text);
+	font-size: 0.9rem;
+	line-height: 1.6;
 }
 
 /* <pre> 밖의 <code> 는 --color-primary 색상 사용 */
 code {
-  color: var(--color-primary);
+	color: var(--color-primary);
 }
 
 /* <pre> 안의 <code> 는 부모 <pre> 의 글자색 상속 */
 pre code {
-  color: inherit;
+	color: inherit;
 }
 
 /* min() 으로 화면이 좁아지면 카드의 좌/우 여백을 남기고, 넓으면 본문 폭을 760px 로 제한. */
 .lesson {
 
-  /*
-          < CSS 수학 함수 >
+	/*
+            < CSS 수학 함수 >
 
     min(값1, 값2, ...)
     - 쉼표로 구분한 인수 중 가장 작은 값을 반환.
@@ -163,165 +165,166 @@ pre code {
     font-size: max(1rem, 2vw);
     - 1rem 과 화면 너비의 2% 중 큰 글자 크기를 사용.
   */
-  width: min(100% - 2rem, 760px);
-  margin: 0 auto;
-  padding: 4rem 0;
+	width: min(100% - 2rem, 760px);
+	margin: 0 auto;
+	padding: 4rem 0;
 }
 
 .lesson__header {
 
-  /* 버튼(theme-toggle) 배치를 위해 포지션 적용 */
-  position: relative;
-  margin-bottom: 2rem;
+	/* 버튼(theme-toggle) 배치를 위해 포지션 적용 */
+	position: relative;
+	margin-bottom: 2rem;
 }
 
 .eyebrow,
 .card__number {
-  margin: 0 0 var(--space-small);
-  color: var(--color-primary);
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
+	margin: 0 0 var(--space-small);
+	color: var(--color-primary);
+	font-size: 0.82rem;
+	font-weight: 700;
+	letter-spacing: 0.04em;
 }
 
 h1 {
-  margin: 0;
+	margin: 0;
 
-  /*
-          < CSS 수학 함수 >
-
-    clamp(최솟값, 선호값, 최댓값)
-    - 선호값이 최솟값보다 작으면 최솟값을 사용.
-    - 선호값이 최솟값과 최댓값 사이면 선호값을 사용.
-    - 선호값이 최댓값보다 크면 최댓값을 사용.
-    - 인수는 순서대로 3개이며, 서로 다른 단위를 함께 쓸 수 있음.
-  
-    예:
-    font-size: clamp(2rem, 6vw, 3rem);
-    - 2rem ~ 3rem 범위 안에서 화면 너비에 따라 글자 크기를 6vw 기준으로 조절.
-    - 단, 2rem 보다 작아지지 않고, 3rem 보다 커지지 않음.
-  */
-  font-size: clamp(2rem, 6vw, 3rem);
-  line-height: 1.2;
+	/*
+                < CSS 수학 함수 >
+    
+        clamp(최솟값, 선호값, 최댓값)
+        - 선호값이 최솟값보다 작으면 최솟값을 사용.
+        - 선호값이 최솟값과 최댓값 사이면 선호값을 사용.
+        - 선호값이 최댓값보다 크면 최댓값을 사용.
+        - 인수는 순서대로 3개이며, 서로 다른 단위를 함께 쓸 수 있음.
+    
+        예:
+        font-size: clamp(2rem, 6vw, 3rem);
+        - 2rem ~ 3rem 범위 안에서 화면 너비에 따라 글자 크기를 6vw 기준으로 조절.
+        - 단, 2rem 보다 작아지지 않고, 3rem 보다 커지지 않음.
+    */
+	font-size: clamp(2rem, 6vw, 3rem);
+	line-height: 1.2;
 }
 
 .intro {
-  margin: var(--space-medium) 0 0;
-  color: var(--color-muted);
+	margin: var(--space-medium) 0 0;
+	color: var(--color-muted);
 }
 
 /* 테마 버튼도 표면·글자·테두리 색을 변수로 받아 테마 변경에 따라 변환. */
 .theme-toggle {
-  position: absolute;
-  top: 0;
-  right: 0;
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-small);
-  padding: 0.65rem 0.9rem;
-  border: 1px solid var(--color-border);
-  border-radius: 999px;
-  background: var(--color-surface);
-  color: var(--color-text);
-  cursor: pointer;
+	position: absolute;
+	top: 0;
+	right: 0;
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-small);
+	padding: 0.65rem 0.9rem;
+	border: 1px solid var(--color-border);
+	border-radius: 999px;
+	background: var(--color-surface);
+	color: var(--color-text);
+	cursor: pointer;
 }
 
 .theme-toggle:hover {
-  border-color: var(--color-primary);
+	border-color: var(--color-primary);
 }
 
 /* 카드의 배경, 테두리, 모서리, 그림자 모두 공통 변수로 관리. */
 .card {
-  margin-top: var(--space-section);
-  padding: clamp(1.25rem, 4vw, 2rem);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-card);
-  background: var(--color-surface);
-  box-shadow: var(--shadow-card);
+	margin-top: var(--space-section);
+	padding: clamp(1.25rem, 4vw, 2rem);
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-card);
+	background: var(--color-surface);
+	box-shadow: var(--shadow-card);
 
-  /*
-    중첩 규칙 : & 는 현재 부모 선택자(.card)를 뜻하므로 결과는 .card h2
-                자손 선택자는 & 생략 가능.
-  */
-  h2 {
-    margin: 0 0 var(--space-small);
-    font-size: 1.2rem;
-  }
+	/*
+        중첩 규칙 : & 는 현재 부모 선택자(.card)를 뜻하므로 결과는 .card h2
+                    자손과 자식 선택자는 & 생략 가능.
+    */
+	h2 {
+		margin: 0 0 var(--space-small);
+		font-size: 1.2rem;
+	}
 
-  /*
-    부모 선택자의 상태도 중첩 안쪽에 함께 적욕가능. 결과는 .card:hover
-  */
-  &:hover {
-    border-color: var(--color-primary);
-  }
+	/*
+        부모 선택자의 상태도 중첩 안쪽에 함께 적욕가능. 결과는 .card:hover
+        단, 이와같이 부모의 상태를 나타내는 가상 클래스 선택자는 & 생략 불가.
+    */
+	&:hover {
+		border-color: var(--color-primary);
+	}
 }
 
 .card>p:not(.card__number) {
-  margin: 0;
-  color: var(--color-muted);
+	margin: 0;
+	color: var(--color-muted);
 }
 
 /* 이 예시의 배경과 버튼은 위에서 선언한 색상 변수를 공유. */
 .example {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-medium);
-  margin-top: var(--space-large);
-  padding: var(--space-medium);
-  border-radius: 0.75rem;
-  background: var(--color-primary-soft);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-medium);
+	margin-top: var(--space-large);
+	padding: var(--space-medium);
+	border-radius: 0.75rem;
+	background: var(--color-primary-soft);
 }
 
 .example strong {
-  color: var(--color-primary);
+	color: var(--color-primary);
 }
 
 .example p {
-  margin: 0.25rem 0 0;
-  color: var(--color-muted);
-  font-size: 0.9rem;
+	margin: 0.25rem 0 0;
+	color: var(--color-muted);
+	font-size: 0.9rem;
 }
 
 /* 
-  .example dib 는 flex 를 설정하지 않아 기본값이 flex: 0 1 auto 가 적용되어, auto 기준으로
-  콘텐츠 크기에서 시작하고, 남는 공간을 더 차지하지는 않으며(grow: 0), 공간이 부족하면
-  줄어들 수 있도록 설정.
-  반면 .demo-button 은 flex: 0 0 auto 로 설정하여, 콘텐츠 크기에서 시작하고, 남는 공간을 더
-  차지하지 않으며(grow: 0), 공간이 부족해도 줄어들지 않도록(shrink: 0) 설정.
+    .example div 는 flex 를 설정하지 않아 기본값이 flex: 0 1 auto 가 적용되어, auto 기준으로
+    콘텐츠 크기에서 시작하고, 남는 공간을 더 차지하지는 않으며(grow: 0), 공간이 부족하면
+    줄어들 수 있도록 설정.
+    반면 .demo-button 은 flex: 0 0 auto 로 설정하여, 콘텐츠 크기에서 시작하고, 남는 공간을 더
+    차지하지 않으며(grow: 0), 공간이 부족해도 줄어들지 않도록(shrink: 0) 설정.
 */
 .demo-button {
-  flex: 0 0 auto;
-  padding: 0.65rem 1rem;
-  border: 0;
-  border-radius: 0.6rem;
-  background: var(--color-primary);
-  color: #fff;
-  cursor: pointer;
+	flex: 0 0 auto;
+	padding: 0.65rem 1rem;
+	border: 0;
+	border-radius: 0.6rem;
+	background: var(--color-primary);
+	color: #fff;
+	cursor: pointer;
 }
 
 .next-step {
-  display: flex;
-  gap: var(--space-small);
-  align-items: flex-start;
-  margin-top: var(--space-large);
-  color: var(--color-muted);
-  font-size: 0.92rem;
+	display: flex;
+	gap: var(--space-small);
+	align-items: flex-start;
+	margin-top: var(--space-large);
+	color: var(--color-muted);
+	font-size: 0.92rem;
 }
 
 .next-step span {
-  color: var(--color-primary);
-  font-weight: 800;
+	color: var(--color-primary);
+	font-weight: 800;
 }
 
 /* 작은 화면에서는 .lesson 의 상/하 여백을 줄이고, 예시 버튼 위치를 바꾸어 예시 내용을 세로로 쌓음. */
 @media (width <=560px) {
-  .lesson {
-    padding: 2.5rem 0;
-  }
+	.lesson {
+		padding: 2.5rem 0;
+	}
 
-  .example {
-    align-items: flex-start;
-    flex-direction: column;
-  }
+	.example {
+		align-items: flex-start;
+		flex-direction: column;
+	}
 }
